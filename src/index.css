@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+div h1 {
+  color: green;
+  text-align: center;
+  margin-top: 0;
+  display: flex;
+}
+
+.head {
+  width: 50%;
+  background-color: burlywood;
+  margin: auto;
+  border-radius: 12px;
+}
+h2 {
+  margin-top: 40px;
+  padding-left: 20px;
+  color: blueviolet;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.tot {
+  margin-top: 10px;
+  padding-left: 10px;
+  color: red;
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font: bolder;
+  font-size: 30px;
+}
+.button {
+  padding: 10px 20px;
+  background-color: red;
+  border-radius: 12px;
+}
+
+li {
+  display: inline-block;
+  list-style-type: none;
+  margin-left: 10px;
+  /* text-decoration: none; */
+}
+
+.lis {
+  color: blue;
+  display: block;
+  margin: 20px auto;
+  padding-left: 20px;
+}
+
+.alert {
+  color: white;
+  margin: auto;
+  margin-top: 10px ;
+  /* margin-left: 10px auto; */
+  box-shadow: 2px 4px 8px red;
+  background-color: blue;
+  border: thick solid white;
+  border-radius: 5px;
+  width: 45%;
+  text-align: center;
+}
+
+/* .container {
+  width: 300px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+.word {
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 6px;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+} */
+
+
+/* General app container */
+.app-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.app-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* UserForm styles */
+.user-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.user-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  font-size: 14px;
+}
+
+.user-form button {
+  padding: 10px 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.user-form button:hover {
+  background: #45a049;
+}
+
+/* UserList styles */
+.user-list {
+  list-style: none;
+  padding: 0;
+}
+
+.user-list li {
+  background: #fff;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s ease;
+}
+
+.user-list li:hover {
+  transform: scale(1.02);
+  background: #f1f1f1;
+}
+
+.butn {
+  padding: 10px 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-left: 50px;
+  /* padding-left: 50px; */
+  /* gap: 40px; */
+}
+.dash {
+  /* border: thick solid red; */
+  height: 70vh;
+  width: 180px;
+  /* margin: 30px 20px; */
+  background-color: burlywood;
+  /* border-radius: 20px; */
+}
+
+.dash h3 {
+  text-align: center;
+  padding-top: 20px;
+  color: green;
+}
+
+.dash li {
+  padding: 30px 20px;
+  color: red;
+}
+/* FOR PRODUCT.JSX AND PRODUCTDETAILS */
+
+.product-container {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.loading-text {
+  color: #555;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.reload-btn {
+  padding: 8px 14px;
+  border: none;
+  background-color: #0d6efd;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.reload-btn:hover {
+  background-color: #084298;
+}
+
+.product-list ul {
+  list-style: none;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-list ul:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-list li:first-child {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.product-list li:last-child {
+  color: #666;
+  font-size: 14px;
+}
+
+
+.product-details {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.product-details h2 {
+  margin-bottom: 15px;
+}
+
+.product-details h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.product-details p {
+  font-size: 18px;
+  color: #0d6efd;
+  font-weight: bold;
+}
